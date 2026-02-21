@@ -1,0 +1,13 @@
+# Ignorar todo por defecto
+*
+
+# Excepto los archivos de agentes
+!agents/
+!agents/*.md
+!config.yaml
+!README.md
+!.gitignore
+
+# Ignorar dentro de agents excepto los .md
+agents/*
+!agents/*.md

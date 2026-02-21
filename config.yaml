@@ -1,0 +1,51 @@
+# Default agent configuration
+# These agents are available globally for all projects
+
+agents:
+  # Primary orchestrator
+  orchestrator:
+    file: ~/.config/opencode/agents/orchestrator.md
+    mode: primary
+    
+  # Specification and requirements
+  spec:
+    file: ~/.config/opencode/agents/spec.md
+    mode: subagent
+    
+  # Architecture decisions
+  architect:
+    file: ~/.config/opencode/agents/architect.md
+    mode: subagent
+    
+  # Backend development
+  dev-backend:
+    file: ~/.config/opencode/agents/backend.md
+    mode: subagent
+    
+  # Frontend development
+  dev-frontend:
+    file: ~/.config/opencode/agents/frontend.md
+    mode: subagent
+    
+  # Unit testing
+  tester:
+    file: ~/.config/opencode/agents/tester.md
+    mode: subagent
+    
+  # QA and integration testing
+  qa:
+    file: ~/.config/opencode/agents/qa.md
+    mode: subagent
+    
+  # Code review
+  reviewer:
+    file: ~/.config/opencode/agents/reviewer.md
+    mode: subagent
+
+# Default settings
+defaults:
+  temperature: 0.2
+  context_window: 128000
+  
+# Global skills (available to all agents)
+global_skills: []
